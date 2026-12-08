@@ -1,0 +1,20 @@
+{
+  "name": "nvidia_nat_eval",
+  "package": "nvidia-nat-eval",
+  "version": "1.0.0",
+  "title": "مكتبة nvidia_nat_eval — مكتبة nat للغة APL للغة APL",
+  "description": "مكتبة nat للغة APL. كلمات عربية للغة APL تلف حزمة nat.",
+  "entry": "nvidia_nat_eval_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nvidia-nat-eval"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nvidia_nat_eval"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nvidia_nat_eval"
+}
